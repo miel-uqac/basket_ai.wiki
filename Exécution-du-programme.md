@@ -10,4 +10,5 @@ Si vous avez un problème avec le téléchargement de ces deux fichier, vous pou
 Lancer la commande:
 
 ![Image2](https://github.com/user-attachments/assets/0e6bd02d-1c69-4a99-b15c-18b780ae03ba)
+
 python3 testd.py --prototxt MobileNetSSD_deploy.prototxt --model MobileNetSSD_deploy.caffemodel --confidence 0.9
