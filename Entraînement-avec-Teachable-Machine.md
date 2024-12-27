@@ -20,3 +20,7 @@ b) Intégration dans le projet :
 - Classification des objets :
  Appliquez la classification sur chaque image capturée.
  Associez chaque objet à son réceptacle correspondant (ex. : Ballon -> bac plastique, Canette -> bac métal).
+
+c) Test de reconnaissance :
+- Testez le système en jetant différents objets dans le panier et vérifiez que la classification est correcte.
+- Analysez les résultats et réentraînez le modèle si nécessaire pour améliorer la précision.
